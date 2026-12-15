@@ -9,9 +9,9 @@ We are going to deploy our Data Plane in a Minikube Cluster over Podman. This wo
 
 
 
-### Podman 6.0.2
+### Podman 6.2.1
 
-Here are the [instructions](https://podman.io/docs/installation) to install Podman and the installation package for [6.0.2 version](https://github.com/containers/podman/releases/tag/v6.0.2).
+Here are the [instructions](https://podman.io/docs/installation) to install Podman and the installation package for [6.2.1 version](https://github.com/containers/podman/releases/tag/v6.2.1).
 
 
 Initialize a machine:
@@ -35,15 +35,15 @@ podman --version
 
 Output: 
 ```
-podman version 6.0.2
+podman version 6.2.1
 ```
 
-### Minikube 1.38.1
+### Minikube 1.39.0
 
 You can install it with:
 
 ```
-curl -LO https://github.com/kubernetes/minikube/releases/download/v1.38.1/minikube-darwin-arm64
+curl -LO https://github.com/kubernetes/minikube/releases/download/v1.39.0/minikube-darwin-arm64
 sudo install minikube-darwin-arm64 /usr/local/bin/minikube
 ```
 
@@ -52,7 +52,7 @@ minikube version
 ```
 Output:
 ```
-minikube version: v1.38.1
+minikube version: v1.39.0
 commit: c93a4cb9311efc66b90d33ea03f75f2c4120e9b0
 ```
 
